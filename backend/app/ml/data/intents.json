@@ -1,0 +1,153 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "hello there", "good morning", "good evening", "good afternoon",
+        "namaste", "vanakkam", "namaskara", "namaskaram", "hey bot", "hi intellibot", "howdy",
+        "is anyone there", "greetings", "hey there", "what's up", "yo"
+      ],
+      "responses": [
+        "Hello! I am **IntelliBot AI**, your intelligent multi-turn companion and academic tutor. How can I assist your learning or project today?",
+        "Greetings! IntelliBot AI is ready to help you explore concepts, write code, solve problems, or chat in multiple languages. What's on your mind?",
+        "Namaste! Welcome to IntelliBot AI. I can teach difficult topics, generate code, summarize documents, or answer questions. What would you like to do?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you later", "catch you later", "exit", "quit", "talk to you soon",
+        "farewell", "have a nice day", "bye bye", "leaving now", "signing off"
+      ],
+      "responses": [
+        "Goodbye! It was a pleasure assisting you. Feel free to come back whenever you have more questions!",
+        "Farewell! Keep learning and exploring. Have a wonderful day ahead!",
+        "Bye! Your conversation is safely stored. See you next time you need IntelliBot AI!"
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "who are you", "what is your name", "what can you do", "tell me about yourself",
+        "who built you", "what is intellibot", "describe yourself", "what features do you have",
+        "are you an ai", "what model are you", "how do you work"
+      ],
+      "responses": [
+        "I am **IntelliBot AI** – an intelligent conversational AI and cognitive tutor built using Natural Language Processing (NLP), Scikit-Learn intent classification, TF-IDF vectorization, Cosine Similarity knowledge retrieval, and Transformer language models. I can teach concepts, generate code, summarize files, and converse in English, Hindi, Kannada, Telugu, Tamil, and Malayalam!",
+        "My name is **IntelliBot AI**. I feature a hybrid AI pipeline: text preprocessing (lemmatization & tokenization), a machine-learning intent classifier, TF-IDF semantic search, multi-language support, and context-aware conversational generation."
+      ]
+    },
+    {
+      "tag": "academic_tutor",
+      "patterns": [
+        "explain photosynthesis simply", "teach me binary search algorithm", "explain quantum computing to a beginner",
+        "what is newton third law of motion", "explain operating system scheduling", "what is dbms normalization",
+        "explain how the human heart works", "teach me how backpropagation works in neural networks",
+        "explain the theory of relativity", "what is polymorphism in object oriented programming",
+        "explain recursion like I am five", "can you act as my tutor and explain this topic"
+      ],
+      "responses": [
+        "I'd love to teach you this! Let's break down the concept step-by-step with clear analogies, real-world examples, and foundational principles.",
+        "As your personal AI tutor, I will simplify this topic so it's intuitive and memorable. Let's explore the core idea first, followed by practical details."
+      ]
+    },
+    {
+      "tag": "coding_programming",
+      "patterns": [
+        "write a python script for binary search", "generate react code for a counter component",
+        "how do i connect sqlite in python", "write a quicksort function in java", "debug this javascript function",
+        "create a fastapi rest api endpoint", "how to write a sql query for join", "write code for linked list in c++",
+        "generate python code to train a machine learning model", "show me a code example",
+        "how to implement jwt authentication", "write a regex to validate email address"
+      ],
+      "responses": [
+        "Here is the clean, efficient, and well-commented code solution along with explanation and complexity analysis:",
+        "Sure! Below is the production-ready code with complete syntax highlighting, usage guide, and best practices."
+      ]
+    },
+    {
+      "tag": "summarize_text",
+      "patterns": [
+        "summarize this paragraph for me", "give me a tldr of this text", "condense the following article",
+        "can you summarize these notes", "give me the key bullet points from this text",
+        "summarize what we discussed", "make this long text short and concise"
+      ],
+      "responses": [
+        "Here is a concise, executive summary highlighting the essential points and key takeaways:",
+        "I have condensed your text into key structured bullet points for quick retention."
+      ]
+    },
+    {
+      "tag": "math_step_by_step",
+      "patterns": [
+        "solve 2x + 5 = 15 step by step", "find the derivative of x^2 + 3x", "calculate the integral of sin(x)",
+        "how to calculate standard deviation step by step", "solve this quadratic equation",
+        "solve this math problem with steps", "show step by step calculation",
+        "how to find matrix multiplication step by step"
+      ],
+      "responses": [
+        "Let's solve this mathematical problem systematically step-by-step with complete mathematical reasoning.",
+        "Here is the detailed step-by-step solution showing each algebraic transformation and the final result."
+      ]
+    },
+    {
+      "tag": "translation_request",
+      "patterns": [
+        "translate this into hindi", "how do you say hello in kannada", "translate to telugu",
+        "translate this sentence to tamil", "translate into malayalam", "can you translate this to english",
+        "translate the following paragraph", "how to write this in hindi"
+      ],
+      "responses": [
+        "Here is the accurate translation retaining natural semantic nuance and grammar for the selected target language.",
+        "Translation completed! Here is how it translates naturally into the target language."
+      ]
+    },
+    {
+      "tag": "knowledge_retrieval",
+      "patterns": [
+        "what is artificial intelligence", "define machine learning", "what is natural language processing",
+        "what is tf-idf", "what is cosine similarity", "explain neural networks",
+        "what is supervised learning", "what is deep learning", "what is an api",
+        "what is cloud computing", "what is transfer learning"
+      ],
+      "responses": [
+        "Here is the formal definition, conceptual overview, and key significance based on our verified knowledge base.",
+        "Let's examine the definition, core architecture, and practical applications of this technology."
+      ]
+    },
+    {
+      "tag": "document_qa",
+      "patterns": [
+        "what does the uploaded document say", "summarize my uploaded pdf", "find the conclusions in the file",
+        "extract key information from this document", "explain the uploaded research paper",
+        "what are the main points in the attached file", "answer questions from my document"
+      ],
+      "responses": [
+        "Based on the content extracted from your uploaded document, here is the relevant answer and summary.",
+        "I have indexed your document using TF-IDF chunks. Here is what the document details regarding your query:"
+      ]
+    },
+    {
+      "tag": "feedback_praise",
+      "patterns": [
+        "thank you", "thanks a lot", "awesome job", "you are very smart", "great answer",
+        "that was really helpful", "excellent response", "appreciate your help", "good bot"
+      ],
+      "responses": [
+        "You're very welcome! I'm delighted that was helpful. Do you have any follow-up questions?",
+        "Happy to help! Keep the great questions coming!",
+        "Thank you! Feel free to ask more questions anytime."
+      ]
+    },
+    {
+      "tag": "clarification_needed",
+      "patterns": [
+        "tell me more", "what about it", "huh", "do it", "?", "stuff", "okay and", "elaborate please"
+      ],
+      "responses": [
+        "Could you please specify which topic or aspect you would like me to elaborate on? Providing a bit more detail will help me give you the best answer!",
+        "I'd love to go deeper! Could you clarify your question or tell me which specific part you'd like to focus on?"
+      ]
+    }
+  ]
+}

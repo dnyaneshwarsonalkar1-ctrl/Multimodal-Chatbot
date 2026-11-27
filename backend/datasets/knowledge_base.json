@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ai_definition",
+    "topic": "Artificial Intelligence",
+    "keywords": ["artificial intelligence", "ai", "definition", "turing test", "machine intelligence"],
+    "content": "Artificial Intelligence (AI) is the simulation of human intelligence processes by computer systems. These processes include learning (the acquisition of information and rules for using it), reasoning (using rules to reach approximate or definite conclusions), and self-correction. Classical subfields include Expert Systems, Natural Language Processing, Speech Recognition, Computer Vision, and Robotics."
+  },
+  {
+    "id": "multimodal_ai",
+    "topic": "Multimodal Artificial Intelligence",
+    "keywords": ["multimodal", "multimodal ai", "vision language model", "vlm", "image understanding", "computer vision"],
+    "content": "Multimodal AI systems combine multiple sensory inputs such as natural language text, digital images, audio, and video into a unified representation space. Large Vision-Language Models (VLMs) like Google Gemini use cross-attention and projection layers to map visual tokens directly into language token embeddings, allowing simultaneous visual perception, diagram reading, OCR, chart analysis, and contextual text reasoning."
+  },
+  {
+    "id": "ml_definition",
+    "topic": "Machine Learning",
+    "keywords": ["machine learning", "ml", "supervised learning", "unsupervised learning", "reinforcement learning"],
+    "content": "Machine Learning is a subset of artificial intelligence where algorithms build a mathematical model based on sample data, known as training data, to make predictions or decisions without being explicitly programmed to do so. The three foundational paradigms are Supervised Learning (labeled targets like classification and regression), Unsupervised Learning (discovering hidden patterns like clustering and PCA), and Reinforcement Learning (policy learning via reward-penalty feedback loops)."
+  },
+  {
+    "id": "nlp_definition",
+    "topic": "Natural Language Processing",
+    "keywords": ["natural language processing", "nlp", "tokenization", "lemmatization", "stemming", "parsing"],
+    "content": "Natural Language Processing (NLP) is a branch of artificial intelligence and computational linguistics concerned with giving computers the ability to understand text and spoken words in much the same way human beings can. Essential NLP stages include sentence segmentation, tokenization, stopword removal, stemming/lemmatization, POS tagging, named entity recognition (NER), and sentiment/intent classification."
+  },
+  {
+    "id": "tfidf_explanation",
+    "topic": "TF-IDF (Term Frequency-Inverse Document Frequency)",
+    "keywords": ["tf-idf", "term frequency", "inverse document frequency", "vector space model", "information retrieval"],
+    "content": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a statistical numerical measure used in Information Retrieval and text mining to quantify how important a word is to a document in a collection or corpus. TF(t, d) measures the frequency of term t in document d. IDF(t, D) = log(N / (1 + df(t))) penalizes common terms across all N documents. Multiplying them yields TF * IDF, where high scores indicate terms distinctive to a specific document."
+  },
+  {
+    "id": "cosine_similarity_explanation",
+    "topic": "Cosine Similarity",
+    "keywords": ["cosine similarity", "dot product", "vector similarity", "angle between vectors", "metric"],
+    "content": "Cosine Similarity is a metric used to determine how similar two non-zero multidimensional vectors are, regardless of their magnitude. Mathematically defined as cos(theta) = (A · B) / (||A|| * ||B||), it computes the dot product of vectors A and B divided by the product of their Euclidean lengths (L2 norms). In text retrieval with TF-IDF, it measures the directional alignment between a user query vector and candidate document vectors, yielding a score between 0.0 (orthogonal/unrelated) and 1.0 (identical direction)."
+  },
+  {
+    "id": "intent_classification_explanation",
+    "topic": "Intent Classification in Conversational AI",
+    "keywords": ["intent classification", "dialogue system", "text classification", "scikit-learn", "logistic regression", "multinomial naive bayes"],
+    "content": "Intent Classification is the automated categorization of user utterances into predefined intentions or goals (e.g., 'greeting', 'image_analysis', 'coding_programming', 'academic_tutor'). In IntelliBot AI, user text is preprocessed, mapped into numerical vector representations (TF-IDF n-grams), and classified using a supervised machine learning model (such as Logistic Regression) yielding class probabilities and a confidence score."
+  },
+  {
+    "id": "transformer_llm_explanation",
+    "topic": "Transformer Architecture & Large Language Models",
+    "keywords": ["transformer", "attention mechanism", "self-attention", "llm", "large language model", "generative ai"],
+    "content": "The Transformer architecture, introduced by Vaswani et al. (2017) in 'Attention Is All You Need', replaces recurrent neural networks with multi-head self-attention mechanisms. Self-attention enables models to weigh the contextual relevance of all words in a sequence simultaneously, overcoming vanishing gradient constraints. Modern Large Language Models (LLMs) use stacked transformer decoders trained on internet-scale corpora with next-token prediction, fine-tuned with Instruction Tuning and RLHF."
+  },
+  {
+    "id": "dbms_normalization",
+    "topic": "Database Normalization",
+    "keywords": ["normalization", "1nf", "2nf", "3nf", "bcnf", "database", "sql", "redundancy"],
+    "content": "Database Normalization is the systematic technique of organizing relational database tables to minimize data redundancy and prevent update, insertion, and deletion anomalies. 1NF requires atomic values and unique records. 2NF requires 1NF and no partial dependencies (non-prime attributes fully dependent on candidate keys). 3NF requires 2NF and no transitive dependencies. BCNF (Boyce-Codd) mandates that for every functional dependency X -> Y, X must be a superkey."
+  },
+  {
+    "id": "binary_search_algorithm",
+    "topic": "Binary Search Algorithm",
+    "keywords": ["binary search", "divide and conquer", "logarithmic time", "searching", "data structures"],
+    "content": "Binary Search is an efficient divide-and-conquer search algorithm on sorted arrays. It operates by continually comparing the search target with the middle element. If the target matches the mid element, its index is returned; if target < mid, search narrows to the left half; if target > mid, search narrows to the right half. Time complexity is O(log N) in worst/average cases and O(1) in best case, with O(1) auxiliary space."
+  },
+  {
+    "id": "operating_systems_scheduling",
+    "topic": "CPU Scheduling Algorithms",
+    "keywords": ["cpu scheduling", "round robin", "first come first served", "fcfs", "shortest job first", "sjf", "priority scheduling"],
+    "content": "CPU Scheduling is the process by which the operating system decides which runnable process in the ready queue is allocated the CPU. Major algorithms include First-Come, First-Served (FCFS, susceptible to convoy effect), Shortest Job First (SJF, optimal average waiting time but requires burst prediction), Priority Scheduling (can suffer from starvation, mitigated by aging), and Round Robin (RR, preemptive time-quantum allocation ideal for time-sharing systems)."
+  }
+]

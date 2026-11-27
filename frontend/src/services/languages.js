@@ -1,0 +1,77 @@
+export const SUPPORTED_LANGUAGES = [
+  // Indian Regional Languages
+  { code: 'en', name: 'English', native: 'English', flag: '🇬🇧', region: 'Global', speechCode: 'en-US' },
+  { code: 'hi', name: 'Hindi', native: 'हिन्दी', flag: '🇮🇳', region: 'India', speechCode: 'hi-IN' },
+  { code: 'kn', name: 'Kannada', native: 'ಕನ್ನಡ', flag: '🇮🇳', region: 'India', speechCode: 'kn-IN' },
+  { code: 'mr', name: 'Marathi', native: 'मराठी', flag: '🇮🇳', region: 'India', speechCode: 'mr-IN' },
+  { code: 'te', name: 'Telugu', native: 'తెలుగు', flag: '🇮🇳', region: 'India', speechCode: 'te-IN' },
+  { code: 'ta', name: 'Tamil', native: 'தமிழ்', flag: '🇮🇳', region: 'India', speechCode: 'ta-IN' },
+  { code: 'ml', name: 'Malayalam', native: 'മലയാളം', flag: '🇮🇳', region: 'India', speechCode: 'ml-IN' },
+  { code: 'bn', name: 'Bengali', native: 'বাংলা', flag: '🇮🇳', region: 'India', speechCode: 'bn-IN' },
+  { code: 'gu', name: 'Gujarati', native: 'ગુજરાતી', flag: '🇮🇳', region: 'India', speechCode: 'gu-IN' },
+  { code: 'pa', name: 'Punjabi', native: 'ਪੰਜਾਬੀ', flag: '🇮🇳', region: 'India', speechCode: 'pa-IN' },
+  { code: 'or', name: 'Odia', native: 'ଓଡ଼ିଆ', flag: '🇮🇳', region: 'India', speechCode: 'or-IN' },
+  { code: 'ur', name: 'Urdu', native: 'اردو', flag: '🇵🇰', region: 'South Asia', speechCode: 'ur-PK' },
+
+  // Global Languages
+  { code: 'es', name: 'Spanish', native: 'Español', flag: '🇪🇸', region: 'Global', speechCode: 'es-ES' },
+  { code: 'fr', name: 'French', native: 'Français', flag: '🇫🇷', region: 'Global', speechCode: 'fr-FR' },
+  { code: 'de', name: 'German', native: 'Deutsch', flag: '🇩🇪', region: 'Global', speechCode: 'de-DE' },
+  { code: 'ja', name: 'Japanese', native: '日本語', flag: '🇯🇵', region: 'Global', speechCode: 'ja-JP' },
+  { code: 'zh', name: 'Chinese', native: '简体中文', flag: '🇨🇳', region: 'Global', speechCode: 'zh-CN' },
+  { code: 'ar', name: 'Arabic', native: 'العربية', flag: '🇸🇦', region: 'Global', speechCode: 'ar-SA' },
+  { code: 'ru', name: 'Russian', native: 'Русский', flag: '🇷🇺', region: 'Global', speechCode: 'ru-RU' },
+  { code: 'pt', name: 'Portuguese', native: 'Português', flag: '🇧🇷', region: 'Global', speechCode: 'pt-BR' },
+  { code: 'it', name: 'Italian', native: 'Italiano', flag: '🇮🇹', region: 'Global', speechCode: 'it-IT' },
+  { code: 'ko', name: 'Korean', native: '한국어', flag: '🇰🇷', region: 'Global', speechCode: 'ko-KR' }
+];
+
+export const LANGUAGE_SPEECH_MAP = {
+  en: 'en-US',
+  hi: 'hi-IN',
+  kn: 'kn-IN',
+  mr: 'mr-IN',
+  te: 'te-IN',
+  ta: 'ta-IN',
+  ml: 'ml-IN',
+  bn: 'bn-IN',
+  gu: 'gu-IN',
+  pa: 'pa-IN',
+  or: 'or-IN',
+  ur: 'ur-PK',
+  es: 'es-ES',
+  fr: 'fr-FR',
+  de: 'de-DE',
+  ja: 'ja-JP',
+  zh: 'zh-CN',
+  ar: 'ar-SA',
+  ru: 'ru-RU',
+  pt: 'pt-BR',
+  it: 'it-IT',
+  ko: 'ko-KR'
+};
+
+export const LANGUAGE_PLACEHOLDERS = {
+  en: 'Ask anything (e.g. explain quantum computing, write python code, solve math)...',
+  hi: 'कुछ भी पूछें (उदा: बाइनरी सर्च समझाएं, पायथन कोड, विज्ञान प्रश्न)...',
+  kn: 'ಏನನ್ನಾದರೂ ಕೇಳಿ (ಉದಾ: ಬೈನರಿ ಸರ್ಚ್ ಎಂದರೇನು, ಪೈಥಾನ್ ಕೋಡ್, ವಿಜ್ಞಾನ)...',
+  mr: 'काहीही विचारा (उदा: अल्गोरिदम समजावून सांगा, पायथन कोड, विज्ञान प्रश्न)...',
+  te: 'ఏదైనా అడగండి (ఉదా: బైనరీ సెర్చ్ వివరించండి, పైథాన్ కోడ్)...',
+  ta: 'எதையும் கேளுங்கள் (எ.கா: பைனரி தேடல், பைதான் குறியீடு)...',
+  ml: 'എന്തും ചോദിക്കാം (ഉദാ: ബൈനറി സെർച്ച്, പൈത്തൺ കോഡ്)...',
+  bn: 'যেকোনো কিছু জিজ্ঞাসা করুন (যেমন: অ্যালগরিদম ব্যাখ্যা করুন, পাইথন কোড)...',
+  gu: 'કંઈ પણ પૂછો (દા.ત. અલ્ગોરિધમ સમજાવો, પાયથોન કોડ)...',
+  pa: 'ਕੁਝ ਵੀ ਪੁੱਛੋ (ਜਿਵੇਂ: ਐਲਗੋਰਿਦਮ ਸਮਝਾਓ, ਪਾਈਥਨ ਕੋਡ)...',
+  or: 'ଯାହା କିଛି ପଚାରନ୍ତୁ (ଉଦା: ଆଲଗୋରିଦମ ବୁଝାନ୍ତୁ, ପାଇଥନ କୋଡ୍)...',
+  ur: 'کچھ بھی پوچھیں (مثلاً الگورتھم کی وضاحت، ازگر کا کوڈ)...',
+  es: 'Pregunta lo que sea (ej. explica algoritmos, escribe código Python)...',
+  fr: 'Posez une question (ex: expliquez un algorithme, écrivez du code Python)...',
+  de: 'Fragen Sie alles (z. B. Algorithmen erklären, Python-Code schreiben)...',
+  ja: '何でも質問してください（例：アルゴリズムの解説、Pythonコードの作成など）...',
+  zh: '输入任何问题（例如：解释二分查找、编写 Python 代码、解答科学问题）...',
+  ar: 'اسأل عن أي شيء (مثال: شرح الخوارزميات، كتابة كود بايثون)...',
+  ru: 'Задайте любой вопрос (например, объясните алгоритмы, напишите код)...',
+  pt: 'Pergunte qualquer coisa (ex: explique algoritmos, crie código Python)...',
+  it: 'Chiedi qualsiasi cosa (es. spiega gli algoritmi, scrivi codice Python)...',
+  ko: '무엇이든 물어보세요 (예: 알고리즘 설명, 파이썬 코드 작성)...'
+};
