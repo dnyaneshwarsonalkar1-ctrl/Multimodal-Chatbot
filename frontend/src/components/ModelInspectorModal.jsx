@@ -42,10 +42,10 @@ export default function ModelInspectorModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
-      <div className="relative w-full max-w-2xl bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/60 backdrop-blur-xs">
+      <div className="relative w-full max-w-2xl bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[92dvh] sm:max-h-[90vh]">
         {/* Header */}
-        <div className="flex items-center justify-between px-5 py-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/80">
+        <div className="flex items-center justify-between px-4 sm:px-5 py-3.5 sm:py-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/80">
           <div className="flex items-center space-x-2.5">
             <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white shadow-xs">
               <Cpu className="w-4 h-4" />
@@ -71,13 +71,13 @@ export default function ModelInspectorModal({
         </div>
 
         {/* Modal Body */}
-        <div className="flex-1 overflow-y-auto p-5 space-y-5 text-xs text-slate-700 dark:text-slate-300">
+        <div className="flex-1 overflow-y-auto p-3.5 sm:p-5 space-y-4 sm:space-y-5 text-xs text-slate-700 dark:text-slate-300">
           {/* Interactive Live Query Tester */}
-          <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/60">
+          <div className="p-3 sm:p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/60">
             <span className="font-semibold text-slate-800 dark:text-slate-200 block mb-2">
               🧪 Test Live Pipeline with Any Query:
             </span>
-            <form onSubmit={handleTestInspect} className="flex gap-2">
+            <form onSubmit={handleTestInspect} className="flex flex-col sm:flex-row gap-2">
               <input
                 type="text"
                 placeholder="e.g. explain binary search, write python code, namaste..."
@@ -121,7 +121,7 @@ export default function ModelInspectorModal({
 
               {/* Step 3: Machine Learning Intent Classification */}
               <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 space-y-3">
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center space-x-2 text-purple-600 dark:text-purple-400 font-semibold">
                     <BarChart3 className="w-4 h-4" />
                     <span>2. Supervised Intent Classification (Scikit-Learn)</span>
@@ -156,7 +156,7 @@ export default function ModelInspectorModal({
 
               {/* Step 4 & 5: TF-IDF & Cosine Similarity Knowledge Retrieval */}
               <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 space-y-2">
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center space-x-2 text-pink-600 dark:text-pink-400 font-semibold">
                     <Layers className="w-4 h-4" />
                     <span>3. TF-IDF Vectorization & Cosine Similarity Retrieval</span>
