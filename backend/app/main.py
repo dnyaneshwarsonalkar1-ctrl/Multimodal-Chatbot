@@ -8,7 +8,6 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy.orm import Session
 
-
 # ============================================================
 # 1. LOAD ENVIRONMENT VARIABLES
 # ============================================================
@@ -32,7 +31,6 @@ print(f"[NOVA AI] Gemini API key configured: {bool(GEMINI_API_KEY)}")
 print(f"[NOVA AI] Gemini model: {GEMINI_MODEL}")
 print("=" * 55 + "\n")
 
-
 # ============================================================
 # 2. IMPORT APPLICATION MODULES
 # ============================================================
@@ -52,7 +50,6 @@ from .api.reeltruth import router as reeltruth_router
 from .services.document_service import extract_text_from_file
 from .utils.file_utils import UPLOAD_DIR, sanitize_filename, MAX_FILE_SIZE, MAX_UPLOAD_SIZE_MB
 from .ml.trainer import train_and_evaluate, MODEL_FILE
-
 
 # ============================================================
 # 3. APPLICATION LIFESPAN
@@ -120,7 +117,6 @@ async def lifespan(app: FastAPI):
 
     print("[NOVA AI] Application shutting down...")
 
-
 # ============================================================
 # 4. CREATE FASTAPI APPLICATION
 # ============================================================
@@ -135,19 +131,23 @@ app = FastAPI(
     lifespan=lifespan
 )
 
-
 # ============================================================
 # 5. CORS CONFIGURATION
 # ============================================================
 
+origins = [
+    "https://multimodal-chatbot-3.onrender.com",
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=origins,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 # ============================================================
 # 6. REGISTER API ROUTERS
@@ -158,7 +158,6 @@ app.include_router(chat_router)
 app.include_router(ml_router)
 app.include_router(reel_router)
 app.include_router(reeltruth_router)
-
 
 # ============================================================
 # 6b. HEALTH CHECK & PROVIDER STATUS
@@ -176,14 +175,11 @@ def health_check():
         "provider_status": provider_status
     }
 
-
 @app.get("/api/provider-status")
 def provider_status_endpoint():
     """Live AI provider verification for frontend model and status pills."""
     pipeline = get_pipeline()
     return pipeline.multimodal_service.check_provider_status()
-
-
 
 # ============================================================
 # 7. UPLOAD DIRECTORY
@@ -196,7 +192,6 @@ app.mount(
     StaticFiles(directory=UPLOAD_DIR),
     name="uploads"
 )
-
 
 # ============================================================
 # 8. DOCUMENT UPLOAD AND INDEXING
@@ -323,7 +318,6 @@ def upload_document(
             doc_ack_msg
         )
     }
-
 
 # ============================================================
 # 9. SERVE FRONTEND PRODUCTION BUILD
