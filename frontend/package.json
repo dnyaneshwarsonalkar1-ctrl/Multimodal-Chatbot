@@ -13,7 +13,6 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/vite": "^4.3.5",
     "lightningcss-wasm": "^1.33.0",
-    "lightningcss-win32-x64-msvc": "^1.33.0",
     "lucide-react": "^1.76.0",
     "postcss": "^8.5.33",
     "react": "^19.3.1",
