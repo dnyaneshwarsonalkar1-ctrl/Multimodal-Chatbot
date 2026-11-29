@@ -136,7 +136,7 @@ app = FastAPI(
 # ============================================================
 
 origins = [
-    "https://multimodal-chatbot-3.onrender.com",
+    "https://multimodal-chatgpt2.onrender.com",
     "http://localhost:5173",
     "http://127.0.0.1:5173",
 ]
