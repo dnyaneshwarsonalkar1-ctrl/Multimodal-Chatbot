@@ -1,4 +1,7 @@
-const API_BASE = import.meta.env.VITE_API_URL || '/api';
+const API_BASE = (
+  import.meta.env.VITE_API_URL ||
+  'https://multimodal-chatgpt.onrender.com/api'
+).replace(/\/+$/, '');
 
 export async function fetchHealth() {
   const res = await fetch(`${API_BASE}/health`);
